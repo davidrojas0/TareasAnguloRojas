@@ -1,0 +1,3 @@
+def calcular_suma():
+    x = 10 + 20
+    return x
